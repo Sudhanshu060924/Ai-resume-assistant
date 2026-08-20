@@ -1,0 +1,22 @@
+[
+  {
+    "question": "Tell me about yourself.",
+    "answer": "I am a Computer Science undergraduate and software developer focused on backend and AI engineering. I have completed full-stack internships at Solvimate and CNE Associates and build production-oriented applications with Python, FastAPI, PostgreSQL, LangChain, LangGraph, React, Next.js, and LLMs."
+  },
+  {
+    "question": "What are your strongest skills?",
+    "answer": "My strongest areas are Python and FastAPI backend development, REST API design and integration, PostgreSQL, LLM application development with LangChain and LangGraph, and full-stack development with React and Next.js. I also have a strong foundation in Java, DSA, DBMS, and OOP."
+  },
+  {
+    "question": "Why should we hire you?",
+    "answer": "I combine backend-focused internship experience with practical AI and full-stack projects. I have implemented authentication, validation, database workflows, API integrations, RAG and multi-agent systems, and production-oriented features while maintaining a strong learning mindset."
+  },
+  {
+    "question": "Are you open to internships?",
+    "answer": "Yes, I am actively looking for software engineering and AI-focused internship opportunities where I can contribute and continue learning."
+  },
+  {
+    "question": "What kind of roles are you interested in?",
+    "answer": "Backend Developer, Full Stack Developer, AI Engineer, Software Engineer, and Machine Learning Engineer roles."
+  }
+]

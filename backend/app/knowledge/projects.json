@@ -1,0 +1,99 @@
+[
+  {
+    "name": "VidyaRoom",
+    "category": "AI-powered interactive lecture platform",
+    "description": "Transforms recorded lectures into searchable, interactive learning resources with transcription, translation, notes, lecture-grounded Q&A, doubts, ratings, and teacher analytics.",
+    "features": ["Timestamped Groq Whisper transcription", "Gemini translation", "Topic and important-event detection", "Generated notes and PDF downloads", "Private lecture-grounded AI chat", "Student doubts and teacher replies", "Playback and engagement analytics", "Teacher performance dashboard"],
+    "tech_stack": ["Next.js 15", "React 18", "TypeScript", "Tailwind CSS", "FastAPI", "Python 3.13", "SQLAlchemy", "Pydantic", "PostgreSQL", "Neon", "Alembic", "Groq Whisper", "Google Gemini", "Groq LLM", "Cloudinary", "WebSockets"],
+    "award": "Best Approach Award at IBM BOB Hacks '26",
+    "github": "https://github.com/Sudhanshu060924/team_.env_01",
+    "live": "https://vidyaroom.vercel.app",
+    "verification": "Resume and public GitHub README"
+  },
+  {
+    "name": "AI Resume Assistant",
+    "category": "AI chatbot",
+    "description": "Recruiter-facing assistant that answers questions about skills, projects, internships, education, and technical background using a structured knowledge base and persistent multi-turn conversations.",
+    "tech_stack": ["FastAPI", "Python", "Groq", "LLM Integration", "REST APIs", "Neon PostgreSQL", "React", "JavaScript", "HTML", "CSS"],
+    "features": ["Structured resume knowledge", "Context-aware answers", "User authentication", "Persistent chat history", "Conversation management"],
+    "github": "https://github.com/Sudhanshu060924/Ai-resume-assistant",
+    "verification": "Resume and public GitHub README"
+  },
+  {
+    "name": "Short.ly",
+    "category": "Full-stack URL shortener",
+    "description": "URL shortening application with redirects and click analytics.",
+    "features": ["Short URL generation", "URL redirects", "Click analytics", "PostgreSQL persistence", "React frontend"],
+    "tech_stack": ["FastAPI", "SQLAlchemy", "PostgreSQL", "React", "Axios", "JavaScript", "Python", "CSS", "HTML"],
+    "github": "https://github.com/Sudhanshu060924/Short.ly",
+    "live": "https://short-ly-rosy.vercel.app",
+    "verification": "Public GitHub repository"
+  },
+  {
+    "name": "LangChain Multi-Agent Research System",
+    "category": "Multi-agent AI research assistant",
+    "description": "Autonomously searches and reads web sources, writes structured reports, and critiques report quality using specialized agents.",
+    "features": ["Search, reader, writer, and critic agents", "Tavily web research", "Content extraction with fallback strategies", "Report generation and quality scoring", "Interactive static UI"],
+    "tech_stack": ["Python", "LangChain", "LangGraph", "ChatGroq", "Tavily", "BeautifulSoup4", "Trafilatura", "Readability-lxml", "JavaScript", "HTML", "CSS"],
+    "github": "https://github.com/Sudhanshu060924/Research-Agent-using-Lang-chain-",
+    "verification": "Public GitHub repository"
+  },
+  {
+    "name": "AI Resume Analyzer",
+    "category": "LLM resume analysis workflow",
+    "description": "Extracts structured job and candidate data from job descriptions and PDF/DOCX resumes, then scores candidate-job matches.",
+    "features": ["Job-description extraction", "PDF and DOCX resume parsing", "Structured candidate extraction", "Candidate-job match scores", "Batch resume orchestration"],
+    "tech_stack": ["Python", "Groq", "Pydantic", "LLM Integration"],
+    "github": "https://github.com/Sudhanshu060924/Ai-resume-analyzer",
+    "verification": "Public GitHub repository"
+  },
+  {
+    "name": "DSA Pattern-Wise LeetCode Solutions",
+    "category": "Algorithms and interview preparation",
+    "description": "Java explanations and implementations organized by common DSA problem-solving patterns.",
+    "topics": ["Two Pointers", "Binary Search", "Dynamic Programming", "Graphs", "Hash Maps", "Heaps", "Linked Lists", "Merge Intervals", "Prefix Sum", "Recursion", "Sliding Window", "Stacks", "Trees"],
+    "tech_stack": ["Java", "Data Structures and Algorithms"],
+    "github": "https://github.com/Sudhanshu060924/DSA-PatternWise-leetcode-solutions",
+    "verification": "Public GitHub repository"
+  },
+  {
+    "name": "Quiz Backend API",
+    "category": "Java backend API",
+    "description": "REST API for generating quizzes, securely retrieving questions, submitting answers, and evaluating results.",
+    "tech_stack": ["Java", "Spring Boot", "Spring Data JPA", "Hibernate", "MySQL", "Maven"],
+    "github": "https://github.com/Sudhanshu060924/QuizbackendAPI",
+    "verification": "Public GitHub repository"
+  },
+  {
+    "name": "Weather App",
+    "category": "Java web application",
+    "description": "City-based weather application that fetches temperature, humidity, wind speed, and conditions from an external weather API.",
+    "tech_stack": ["Java Servlets", "JSP", "HTML", "CSS", "JavaScript", "OpenWeather API", "Apache Tomcat"],
+    "github": "https://github.com/Sudhanshu060924/Weather-App",
+    "verification": "Public GitHub repository"
+  },
+  {
+    "name": "Web Calculator with Joke Generator",
+    "category": "Java web application",
+    "description": "Performs basic arithmetic and displays a random programming joke with each result.",
+    "tech_stack": ["Java Servlets", "JSP", "HTML", "CSS", "Apache Tomcat"],
+    "github": "https://github.com/Sudhanshu060924/WEBCAL",
+    "verification": "Public GitHub repository"
+  },
+  {
+    "name": "Parking Management System",
+    "category": "Java console application",
+    "description": "Simulates vehicle entry, slot allocation, ticket generation, exit tracking, and duration-based parking fees using object-oriented design.",
+    "tech_stack": ["Java", "OOP", "Java Collections", "Java Date and Time API"],
+    "github": "https://github.com/Sudhanshu060924/Parking-System",
+    "verification": "Public GitHub repository"
+  },
+  {
+    "name": "Mes.ai Chat with AI",
+    "category": "Frontend AI chat project",
+    "description": "A browser-based AI chat project; the public repository currently provides limited documentation.",
+    "tech_stack": ["JavaScript", "HTML", "CSS"],
+    "github": "https://github.com/Sudhanshu060924/Mes.ai-Chat-with-Ai",
+    "verification": "Public GitHub metadata"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "company": "Solvimate",
+    "role": "Full Stack Developer Intern",
+    "duration": "May 2026 - July 2026",
+    "location": "Remote",
+    "responsibilities": [
+      "Contributed to Teja, a production-oriented product, developing full-stack features with a strong backend focus and integrating REST APIs.",
+      "Implemented authentication, data validation, API workflows, and database-driven functionality for end-to-end features.",
+      "Collaborated on API design, request and response schemas, backend debugging, and frontend-backend integration."
+    ],
+    "technologies": ["REST APIs", "Authentication", "Data Validation", "Databases", "Full Stack Development"]
+  },
+  {
+    "company": "CNE Associates",
+    "role": "Full Stack Developer Intern",
+    "duration": "October 2025 - December 2025",
+    "location": "Remote",
+    "responsibilities": [
+      "Developed and deployed the company's responsive website using React, JavaScript, and Tailwind CSS.",
+      "Integrated the Google Sheets API to capture lead and form submissions in structured spreadsheets and reduce manual data entry.",
+      "Built REST API workflows for form validation, data processing, and frontend-backend communication."
+    ],
+    "technologies": ["React", "JavaScript", "Tailwind CSS", "Google Sheets API", "REST APIs"]
+  }
+]

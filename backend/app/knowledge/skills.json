@@ -1,0 +1,10 @@
+{
+  "languages": ["Python", "Java", "JavaScript", "SQL", "HTML", "CSS", "TypeScript"],
+  "backend": ["FastAPI", "Node.js", "Express.js", "REST APIs", "Pydantic", "SQLAlchemy", "Spring Boot", "Java Servlets", "JSP"],
+  "frontend": ["React.js", "Next.js", "Tailwind CSS", "Vite"],
+  "ai_llm": ["LangChain", "LangGraph", "RAG", "AI Agents", "LLM Integration", "Prompt Engineering", "Groq", "Gemini", "Groq Whisper", "Tavily"],
+  "databases": ["PostgreSQL", "Neon", "MongoDB", "MySQL", "SQLite", "Vector Databases"],
+  "tools_platforms": ["Git", "GitHub", "Docker", "Postman", "Swagger/OpenAPI", "Vercel", "Render", "Cloudinary", "Alembic", "Figma", "VS Code"],
+  "foundations": ["Data Structures and Algorithms", "Database Management Systems", "Object-Oriented Programming"],
+  "currently_learning": ["Agentic AI", "LangGraph", "RAG Systems", "Docker", "System Design"]
+}
